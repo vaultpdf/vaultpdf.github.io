@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VaultPDF — 100% Offline PDF Tools &amp; True Redactor for Chrome &amp; Edge</title>
+    <meta
+      name="description"
+      content="Merge, split, compress, scrub metadata, read in dark/sepia mode, and irreversibly redact PDFs 100% locally in Chrome and Microsoft Edge. Files never leave your device."
+    />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="icon" type="image/png" sizes="128x128" href="./icon-128.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="./icon.svg" alt="" width="32" height="32" style="display:block;border-radius:8px;" />
+          </span>
+          <span>VaultPDF</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#permissions">Permissions</a>
+          <a href="#support">Support</a>
+          <a href="./privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="trust-pill">
+            <span class="trust-dot" aria-hidden="true"></span>
+            <span>100% Offline • Files Never Leave Your Device</span>
+          </div>
+
+          <h1>
+            Edit, compress &amp; <span class="hero-accent">irreversibly redact</span> PDFs — zero cloud uploads.
+          </h1>
+          <p class="hero-sub">
+            VaultPDF is a privacy-first Manifest V3 browser extension for Google Chrome and Microsoft Edge.
+            Every operation runs locally inside bundled Web Workers using <code>pdf-lib</code>,
+            <code>pdfjs-dist</code>, and <code>jszip</code>. No backend servers, no accounts, no analytics.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#pricing">Get VaultPDF Pro (One-Time)</a>
+            <a class="btn btn-secondary" href="./privacy.html">Read Privacy Policy</a>
+          </div>
+          <p class="hero-meta">
+            Minimal MV3 permissions (<code>storage</code> only) • Optional Polar license activation • 14-day offline grace window
+          </p>
+
+          <div class="mockup-card" aria-label="VaultPDF workspace preview">
+            <div class="mockup-bar">
+              <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span style="color:#34d399;font-weight:600;">✓ Verified: 0 hidden text layers in redacted pages</span>
+              <span style="color:#a5b4fc;font-weight:700;font-size:11px;">PRO</span>
+            </div>
+            <div class="mockup-body">
+              <aside class="mockup-rail">
+                <div class="mockup-rail-item">Merge &amp; Split</div>
+                <div class="mockup-rail-item active">True Redaction</div>
+                <div class="mockup-rail-item">Smart Compress</div>
+                <div class="mockup-rail-item">Metadata Scrubber</div>
+                <div class="mockup-rail-item">Images to PDF</div>
+                <div class="mockup-rail-item">Watermark &amp; #</div>
+                <div class="mockup-rail-item">Dark / Sepia Reader</div>
+              </aside>
+              <div class="mockup-canvas">
+                <div class="mockup-page">
+                  <h4>Clinical Discharge Summary</h4>
+                  <div class="mockup-line"><span>Patient ID</span><span class="redacted-bar"></span></div>
+                  <div class="mockup-line"><span>Address</span><span class="redacted-bar" style="width:185px;"></span></div>
+                  <div class="mockup-line"><span>Follow-Up</span><strong>Routine review in 6 weeks</strong></div>
+                </div>
+              </div>
+              <aside class="mockup-inspector">
+                <strong style="font-size:11px;letter-spacing:0.05em;color:#8b9bb4;text-transform:uppercase;">Security Report</strong>
+                <div class="mockup-kv"><span>Raster Flattening</span><strong>200 DPI PNG</strong></div>
+                <div class="mockup-kv"><span>Unredacted Pages</span><strong>Lossless Vector</strong></div>
+                <div class="mockup-kv"><span>Metadata Purge</span><strong style="color:#34d399;">Always On</strong></div>
+                <div class="mockup-kv"><span>Network Requests</span><strong style="color:#34d399;">0 Bytes Sent</strong></div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Seven Desktop-Grade PDF Tools, Built for Privacy</h2>
+            <p>Everything stays inside your browser tab — engineered for legal, healthcare, HR, finance, and everyday sensitive documents.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <span class="free-badge">Free (up to 3 files) • Pro Unlimited</span>
+              <h3>Merge, Split &amp; Organize</h3>
+              <p>Drag-and-drop page thumbnails to reorder, rotate 90°/180°/270°, duplicate, delete, and export merged PDFs or custom-range split <code>.zip</code> archives.</p>
+            </article>
+            <article class="card">
+              <span class="pro-badge">VaultPDF Pro</span>
+              <h3>True Irreversible Redaction</h3>
+              <p>Raster-flattens only redacted pages at 150–300 DPI with opaque black pixels burned in, strips annotations/XMP/metadata, copies clean pages losslessly, and verifies 0 surviving text layers.</p>
+            </article>
+            <article class="card">
+              <span class="pro-badge">VaultPDF Pro</span>
+              <h3>Smart Local Compression</h3>
+              <p>Choose Screen (96 DPI), Ebook (150 DPI), or Print (220 DPI) presets with a JPEG quality slider and inspect exact Before vs. After byte savings before downloading.</p>
+            </article>
+            <article class="card">
+              <span class="pro-badge">VaultPDF Pro</span>
+              <h3>Metadata &amp; Hidden-Data Scrubber</h3>
+              <p>Inspect and purge Title, Author, Subject, Keywords, Creator, Producer, timestamps, custom Info keys, XMP streams (including nested XObjects), annotations, outlines, and thumbnails.</p>
+            </article>
+            <article class="card">
+              <span class="free-badge">Free Forever</span>
+              <h3>Images to PDF</h3>
+              <p>Convert local PNG, JPG, and WebP batches into A4, US Letter, or Fit-to-Image PDFs with orientation and margin controls.</p>
+            </article>
+            <article class="card">
+              <span class="pro-badge">VaultPDF Pro</span>
+              <h3>Batch Watermark &amp; Page Numbers</h3>
+              <p>Stamp crisp diagonal text watermarks and formatted page numbers across every page with full support for rotated (0°/90°/180°/270°) and cropped PDF pages.</p>
+            </article>
+            <article class="card">
+              <span class="free-badge">Free Forever</span>
+              <h3>Local Dark &amp; Sepia Reader</h3>
+              <p>Distraction-free viewer with Original, Inverted Dark, Soft Dark, and Sepia comfort filters plus zoom and page jump — without modifying the underlying file.</p>
+            </article>
+            <article class="card">
+              <span class="free-badge">Built-In</span>
+              <h3>Edge-Case Resilience</h3>
+              <p>Gracefully detects encrypted or corrupted PDFs with human-readable inline errors and handles 60–100+ page files cleanly in a background Web Worker.</p>
+            </article>
+            <article class="card">
+              <span class="free-badge">Built-In</span>
+              <h3>Strict CSP &amp; Zero Telemetry</h3>
+              <p>All scripts, fonts, and the <code>pdfjs-dist</code> worker are bundled locally under <code>script-src 'self'</code>. Zero analytics, cookies, or tracking pixels.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Simple One-Time Lifetime Unlock</h2>
+            <p>Use the core toolkit free forever with no account required, or unlock Pro once via Polar license key.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="plan-card">
+              <span class="free-badge">Free Plan</span>
+              <h3>VaultPDF Free</h3>
+              <div class="plan-price">$0 <span>forever</span></div>
+              <ul class="check-list">
+                <li>Merge, reorder, rotate, duplicate &amp; delete (up to 3 PDFs)</li>
+                <li>Basic range splitting (up to 3 outputs)</li>
+                <li>Images to PDF (PNG, JPG, WebP)</li>
+                <li>Local Dark / Soft Dark / Sepia PDF Reader</li>
+                <li>100% offline processing, zero uploads, zero ads</li>
+              </ul>
+            </article>
+
+            <article class="plan-card featured">
+              <span class="pro-badge">Lifetime License</span>
+              <h3>VaultPDF Pro</h3>
+              <div class="plan-price">One-time purchase <span>no subscription</span></div>
+              <ul class="check-list">
+                <li>Everything in Free, plus unlimited batch merge &amp; split</li>
+                <li>True Irreversible Redaction with automated verification badge</li>
+                <li>Smart Local Compression (96 / 150 / 220 DPI + quality slider)</li>
+                <li>Metadata &amp; Hidden-Data Scrubber (clean object-graph rebuild)</li>
+                <li>Batch Watermark &amp; Page Numbers (rotation &amp; CropBox aware)</li>
+                <li>Polar license key delivery, 14-day offline grace window &amp; device transfer</li>
+              </ul>
+              <p style="font-size:13px;color:var(--muted);">
+                After checkout on Polar, paste your license key inside VaultPDF → <strong>Upgrade</strong> or <strong>Settings</strong>.
+                Use <strong>Deactivate This Device</strong> anytime to move your license to another laptop.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="permissions" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Minimal Browser Permissions</h2>
+            <p>Designed to pass strict enterprise security reviews with zero scary browser warnings.</p>
+          </div>
+
+          <table class="perm-table">
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Scope</th>
+                <th>Why VaultPDF Needs It</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>storage</code></td>
+                <td>Required</td>
+                <td>Saves your local theme preference, toolbar click mode, and (for Pro buyers only) the locally cached Polar license validation state for offline use.</td>
+              </tr>
+              <tr>
+                <td><code>https://api.polar.sh/*</code></td>
+                <td>Optional host permission</td>
+                <td>Requested only when you explicitly click <strong>Activate</strong>, <strong>Verify Status</strong>, or <strong>Deactivate This Device</strong>. Never used during PDF processing.</td>
+              </tr>
+              <tr>
+                <td><code>&lt;all_urls&gt;</code>, <code>tabs</code>, <code>activeTab</code></td>
+                <td>Not requested</td>
+                <td>VaultPDF cannot read your browsing history, open tabs, cookies, or web page contents.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="support" class="section">
+        <div class="container">
+          <div class="grid-2">
+            <article class="card">
+              <h3>License Delivery &amp; Offline Grace</h3>
+              <p>
+                Purchases are processed by <strong>Polar</strong> (polar.sh). Your license key is delivered immediately by email and in your Polar customer portal.
+                Once activated locally, VaultPDF Pro continues working offline with a 14-day grace window between optional online checks.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Support &amp; Refund Policy</h3>
+              <p>
+                If VaultPDF Pro fails to run on your supported Chrome or Microsoft Edge desktop browser or does not meet expectations, email <a href="mailto:vaultpdfsupport@gmail.com">vaultpdfsupport@gmail.com</a> within 14 days of purchase for a straightforward refund or support assistance.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 VaultPDF — 100% Offline PDF Tools &amp; Redactor</span>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;">
+          <a href="./index.html">Product Home</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="mailto:vaultpdfsupport@gmail.com">vaultpdfsupport@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

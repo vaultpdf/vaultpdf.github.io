@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VaultPDF Privacy Policy</title>
+    <meta
+      name="description"
+      content="Plain-English privacy policy for the VaultPDF Chrome and Microsoft Edge Manifest V3 browser extension. 100% offline processing, zero uploads, zero analytics."
+    />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="icon" type="image/png" sizes="128x128" href="./icon-128.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="./icon.svg" alt="" width="32" height="32" style="display:block;border-radius:8px;" />
+          </span>
+          <span>VaultPDF</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="./index.html">Product Home</a>
+          <a href="./privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <article class="prose-card">
+        <div class="trust-pill" style="margin-bottom:16px;">
+          <span class="trust-dot" aria-hidden="true"></span>
+          <span>Effective Date: December 31, 2026</span>
+        </div>
+        <h1>VaultPDF Privacy Policy</h1>
+        <p><strong>Product:</strong> VaultPDF — 100% Offline PDF Tools &amp; Redactor (Chrome &amp; Microsoft Edge Manifest V3 Extension)</p>
+
+        <h2>1. Zero-Upload Guarantee</h2>
+        <p>
+          VaultPDF processes every PDF document and image <strong>100% locally inside your browser</strong>
+          using bundled Web Workers and JavaScript libraries (<code>pdf-lib</code>, <code>pdfjs-dist</code>, <code>jszip</code>).
+        </p>
+        <ul>
+          <li>Your PDF files, images, filenames, extracted text, thumbnails, redaction boxes, and metadata <strong>never leave your device</strong>.</li>
+          <li>VaultPDF operates <strong>zero backend file-processing servers</strong>.</li>
+          <li>VaultPDF collects <strong>zero analytics, zero telemetry, zero cookies, and zero crash reports</strong>.</li>
+          <li>VaultPDF loads <strong>zero remote scripts, zero remote fonts, and zero remote CDN assets</strong>.</li>
+        </ul>
+
+        <h2>2. Extension Permissions Explained</h2>
+        <p>VaultPDF requests the smallest possible Manifest V3 permission footprint:</p>
+        <ul>
+          <li>
+            <strong><code>storage</code>:</strong> Used strictly to save your local UI preferences (Dark/Light theme, toolbar click mode)
+            and, if you purchase VaultPDF Pro, your validated license status cache for offline use (14-day grace window).
+          </li>
+          <li>
+            <strong>Optional host permission — <code>https://api.polar.sh/*</code>:</strong> Requested <strong>only</strong> when you
+            explicitly click <strong>Activate</strong>, <strong>Verify Status</strong>, or <strong>Deactivate This Device</strong>
+            for a VaultPDF Pro lifetime license key. No PDF content or personal browsing data is ever transmitted.
+          </li>
+        </ul>
+        <p>
+          VaultPDF does <strong>not</strong> request <code>&lt;all_urls&gt;</code>, <code>tabs</code>,
+          <code>activeTab</code>, <code>history</code>, <code>cookies</code>, or <code>webRequest</code>.
+        </p>
+
+        <h2>3. Optional Pro Licensing (Polar)</h2>
+        <p>
+          If you choose to buy a one-time VaultPDF Pro license key through Polar (<code>polar.sh</code>), your license key,
+          our Polar Organization/Benefit identifiers, and an optional device label (<code>"VaultPDF Browser Extension"</code>)
+          are sent directly to Polar's unauthenticated public license-key endpoints:
+        </p>
+        <ul>
+          <li><code>POST https://api.polar.sh/v1/customer-portal/license-keys/activate</code></li>
+          <li><code>POST https://api.polar.sh/v1/customer-portal/license-keys/validate</code></li>
+          <li><code>POST https://api.polar.sh/v1/customer-portal/license-keys/deactivate</code></li>
+        </ul>
+        <p>
+          No payment card details or personal identity records are stored inside the VaultPDF extension.
+          Payment processing is governed by <a href="https://polar.sh/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Polar's Privacy Policy</a>.
+        </p>
+
+        <h2>4. Data Retention &amp; Removal</h2>
+        <p>You can remove all locally cached preferences and license data at any time by:</p>
+        <ul>
+          <li>Clicking <strong>Deactivate This Device</strong> inside VaultPDF <strong>Settings</strong>, or</li>
+          <li>Uninstalling the VaultPDF extension from your browser.</li>
+        </ul>
+
+        <h2>5. Contact</h2>
+        <p>
+          For privacy questions or support, please email
+          <a href="mailto:vaultpdfsupport@gmail.com">vaultpdfsupport@gmail.com</a>.
+        </p>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 VaultPDF</span>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;">
+          <a href="./index.html">Back to VaultPDF Home</a>
+          <a href="mailto:vaultpdfsupport@gmail.com">vaultpdfsupport@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
